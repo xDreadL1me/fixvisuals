@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fixvisuals",
+  "version": "${version}",
+  "name": "FIX VISUALS",
+  "description": "A client-side visual customization mod for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fixvisuals.FixVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
